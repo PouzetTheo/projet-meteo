@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo Station</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="meteo.js"></script>
+</head>
+<body>
+    <div class="infometeo">
+        <h1>Météo à <span id="ville"></span></h1>
+        <div class="meteo">
+            <div class="ligne">
+                <img src="images/temperature.png" class="img">
+                <p>Température : <span id="temperature"></span> °C</p>
+            </div>
+            <div class="ligne">
+                <p>Conditions : <span id="conditions"></span></p>
+            </div>
+            <div class="ligne">
+                <img src="images/téléchargement.png" class="img">
+                <p>Vent : <span id="vent"></span> km/h</p>
+            </div>
+            <div class="ligne">
+                <img src="images/humidité.png" class="img">
+                <p>Humidité : <span id="humidite"></span> %</p>
+            </div>
+        </div>
+        <p id="maj"></p>
+    </div>
+</body>
+</html>
